@@ -1,14 +1,14 @@
-[\> Wireframe](#-wireframe)<br>
-[\> Mockup](#-mockup)<br>
-[\> FrontEnd — HTML](#-frontend--html)<br>
-[\> FrontEnd — CSS](#-frontend--css)<br>
-[\> BackEnd — PHP](#-backend--php)<br>
-[\> FrontEnd — JavaScript](#-frontend--javascript)
+[\> Wireframe](#wireframe)<br>
+[\> Mockup](#mockup)<br>
+[\> FrontEnd — HTML](#frontend--html)<br>
+[\> FrontEnd — CSS](#frontend--css)<br>
+[\> BackEnd — PHP](#backend--php)<br>
+[\> FrontEnd — JavaScript](#frontend--javascript)
 
 ---
 
 <details>
-<summary><h2>Wireframe</h2></summary>
+<summary><a name="wireframe"></a><strong>Wireframe</strong></summary>
 
 - Kerangka pengembangan gagasan aplikasi
 - Gambaran tata letak dan hierarki
@@ -18,8 +18,10 @@
 
 </details>
 
+---
+
 <details>
-<summary><h2>Mockup</h2></summary>
+<summary><a name="mockup"></a><strong>Mockup</strong></summary>
 
 - Pewarnaan
   - primer untuk aksi (biru: tambah, merah: hapus)
@@ -39,8 +41,10 @@
 
 </details>
 
+---
+
 <details>
-<summary><h2>FrontEnd — HTML</h2></summary>
+<summary><a name="frontend--html"></a><strong>FrontEnd — HTML</strong></summary>
 
 - Tag HTML murni (dokumentasi kode: [`kontrol versi/1. tag murni html_index.html`](kontrol%20versi/1.%20tag%20murni%20html_index.html))
 
@@ -48,8 +52,10 @@
 
 </details>
 
+---
+
 <details>
-<summary><h2>FrontEnd — CSS</h2></summary>
+<summary><a name="frontend--css"></a><strong>FrontEnd — CSS</strong></summary>
 
 - Atribusi FrontEnd — HTML untuk CSS (dokumentasi kode: [`kontrol versi/2. atribusi css_index.html`](kontrol%20versi/2.%20atribusi%20css_index.html))
 - `style.css`
@@ -58,8 +64,10 @@
 
 </details>
 
+---
+
 <details>
-<summary><h2>BackEnd — PHP</h2></summary>
+<summary><a name="backend--php"></a><strong>BackEnd — PHP</strong></summary>
 
 - Atribusi FrontEnd — HTML untuk PHP (dokumentasi kode: [`kontrol versi/3. atribusi php_index.php`](kontrol%20versi/3.%20atribusi%20php_index.php))
 - `database.sql` (basis data aplikasi)
@@ -81,8 +89,10 @@
 
 </details>
 
+---
+
 <details>
-<summary><h2>FrontEnd — JavaScript</h2></summary>
+<summary><a name="frontend--javascript"></a><strong>FrontEnd — JavaScript</strong></summary>
 
 - Atribusi FrontEnd — HTML untuk JavaScript (dokumentasi kode: [`kontrol versi/8. dengan js_index.php`](kontrol%20versi/8.%20dengan%20js_index.php))
 
