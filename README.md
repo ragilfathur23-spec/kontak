@@ -8,18 +8,18 @@
 ---
 
 <details>
-<summary><h2>&gt; Wireframe</h2></summary>
+<summary><h2>Wireframe</h2></summary>
 
 - Kerangka pengembangan gagasan aplikasi
 - Gambaran tata letak dan hierarki
 - 3 bagian dipisah garis (direpresentasikan sebagai satu layar penuh)
 
-![Wireframe](gambar/wireframe.png)
+![Wireframe](gambar/wireframe.jpg)
 
 </details>
 
 <details>
-<summary><h2>&gt; Mockup</h2></summary>
+<summary><h2>Mockup</h2></summary>
 
 - Pewarnaan
   - primer untuk aksi (biru: tambah, merah: hapus)
@@ -28,7 +28,7 @@
 - Memperjelas tampilan fitur (tombol, input teks, hierarki)
 - Layar fokus form tambah (layar beranda disamarkan)
 
-![Mockup](gambar/mockup.png)
+![Mockup](gambar/mockup.jpg)
 
 **Kelemahan mockup**
 
@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><h2>&gt; FrontEnd — HTML</h2></summary>
+<summary><h2>FrontEnd — HTML</h2></summary>
 
 - Tag HTML murni (dokumentasi kode: [`kontrol versi/1. tag murni html_index.html`](kontrol%20versi/1.%20tag%20murni%20html_index.html))
 
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-<summary><h2>&gt; FrontEnd — CSS</h2></summary>
+<summary><h2>FrontEnd — CSS</h2></summary>
 
 - Atribusi FrontEnd — HTML untuk CSS (dokumentasi kode: [`kontrol versi/2. atribusi css_index.html`](kontrol%20versi/2.%20atribusi%20css_index.html))
 - `style.css`
@@ -59,7 +59,7 @@
 </details>
 
 <details>
-<summary><h2>&gt; BackEnd — PHP</h2></summary>
+<summary><h2>BackEnd — PHP</h2></summary>
 
 - Atribusi FrontEnd — HTML untuk PHP (dokumentasi kode: [`kontrol versi/3. atribusi php_index.php`](kontrol%20versi/3.%20atribusi%20php_index.php))
 - `database.sql` (basis data aplikasi)
@@ -82,7 +82,7 @@
 </details>
 
 <details>
-<summary><h2>&gt; FrontEnd — JavaScript</h2></summary>
+<summary><h2>FrontEnd — JavaScript</h2></summary>
 
 - Atribusi FrontEnd — HTML untuk JavaScript (dokumentasi kode: [`kontrol versi/8. dengan js_index.php`](kontrol%20versi/8.%20dengan%20js_index.php))
 
