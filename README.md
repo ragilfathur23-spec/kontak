@@ -13,7 +13,7 @@
 - Gambaran tata letak dan hierarki
 - 3 bagian dipisah garis (direpresentasikan sebagai satu layar penuh)
 
-![Wireframe](gambar/wireframe.png)
+![Wireframe](gambar/wireframe.PNG)
 
 ---
 
