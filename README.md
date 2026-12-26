@@ -13,7 +13,7 @@
 - Gambaran tata letak dan hierarki
 - 3 bagian dipisah garis (direpresentasikan sebagai satu layar penuh)
 
-![Wireframe](gambar/wireframe.PNG)
+![Wireframe](gambar/wireframe.jpg)
 
 ---
 
@@ -26,7 +26,7 @@
 - Memperjelas tampilan fitur (tombol, input teks, hierarki)
 - Layar fokus form tambah (layar beranda disamarkan)
 
-![Mockup](gambar/mockup.png)
+![Mockup](gambar/mockup.jpg)
 
 **Kelemahan mockup**
 
