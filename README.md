@@ -91,7 +91,7 @@
 
 ---
 
-<details>
+<details open>
 <summary><a name="frontend--javascript"></a><strong>FrontEnd — JavaScript</strong></summary>
 
 - Atribusi FrontEnd — HTML untuk JavaScript (dokumentasi kode: [`kontrol versi/8. dengan js_index.php`](kontrol%20versi/8.%20dengan%20js_index.php))
