@@ -6,6 +6,12 @@ Tujuan repositori ini adalah menunjukkan bahwa saya dapat menyelesaikan seluruh 
 
 **Teknologi yang digunakan:** HTML, CSS, JavaScript, PHP, MySQL, dan XAMPP 8.6.1
 
+## Disclaimer
+
+Seluruh kode di repositori ini merupakan hasil kerja AI. Cara ini saya pilih karena keterbatasan waktu dan pemahaman saya tentang template koding, sehingga proses belajar menjadi lebih cepat dan mudah. Dokumentasi kodenya juga saya simpan untuk dipelajari perlahan jika diperlukan di kemudian hari.
+
+Di luar koding, mulai dari gagasan, pengembangan gagasan, hingga cara kerja untuk mencapai tujuan adalah hasil saya sendiri, dan itulah nilai yang ingin saya tonjolkan dalam karya ini.
+
 ---
 
 [\> Wireframe](#wireframe)<br>
