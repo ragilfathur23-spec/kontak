@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS db_kontak CHARACTER SET utf8mb4;
+USE db_kontak;
+
+CREATE TABLE IF NOT EXISTS kontak (
+    id           INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    nama         VARCHAR(100) NOT NULL,
+    nomor_ponsel VARCHAR(17)  NOT NULL UNIQUE
+);

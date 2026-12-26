@@ -1,0 +1,40 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor dan IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Log dan file sementara
+*.log
+*.tmp
+*.bak
+logs/
+tmp/
+cache/
+
+# Dependensi PHP (Composer) dan JavaScript (npm)
+/vendor/
+node_modules/
+
+# Hasil build
+dist/
+build/
+
+# Unggahan pengguna
+uploads/
+
+# Arsip
+*.zip
+*.rar
+*.7z
