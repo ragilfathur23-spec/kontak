@@ -110,14 +110,14 @@
 
 - Tangkapan layar berhasil ubah
 
-![Tangkapan layar berhasil ubah](gambar/8.3.PNG)
+![Tangkapan layar berhasil ubah](gambar/8.4.PNG)
 
 - Tangkapan konfirmasi hapus
 
-![Tangkapan konfirmasi hapus](gambar/8.4.PNG)
+![Tangkapan konfirmasi hapus](gambar/8.5.PNG)
 
 - Tangkapan layar berhasil hapus
 
-![Tangkapan layar berhasil hapus](gambar/8.5.PNG)
+![Tangkapan layar berhasil hapus](gambar/8.6.PNG)
 
 </details>
