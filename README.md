@@ -1,3 +1,13 @@
+## Overview
+
+Aplikasi kontak sederhana ini dibuat untuk penggunaan pribadi, sehingga aspek keamanannya belum menjadi perhatian. Saya menyadari bahwa hal ini bukan praktik yang baik, terutama untuk aplikasi komersial atau yang dipublikasikan. Karena itu, aplikasi ini sebaiknya hanya dijalankan di komputer lokal.
+
+Tujuan repositori ini adalah menunjukkan bahwa saya dapat menyelesaikan seluruh gagasan saya, mulai dari wireframe, mockup, hingga aplikasi yang bisa menambah, mengubah, dan menghapus data.
+
+**Teknologi yang digunakan:** HTML, CSS, JavaScript, PHP, MySQL, dan XAMPP 8.6.1
+
+---
+
 [\> Wireframe](#wireframe)<br>
 [\> Mockup](#mockup)<br>
 [\> FrontEnd — HTML](#frontend--html)<br>
